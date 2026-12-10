@@ -2,9 +2,9 @@
 
 # Build Order
 
-**Turn Age of Empires II strategy guides into measurable practice programs.**
+**Know exactly why your build order was late — and what to fix next game.**
 
-[buildorder.gg](https://buildorder.gg) · [Watcher client](https://github.com/buildorder-gg/watcher) · [LinkedIn](https://www.linkedin.com/company/buildorder-gg)
+[buildorder.gg](https://buildorder.gg) · [Download the client](https://github.com/buildorder-gg/watcher) · [LinkedIn](https://www.linkedin.com/company/buildorder-gg)
 
 </div>
 
@@ -12,60 +12,51 @@
 
 ## The problem
 
-Top Age of Empires II players sell guides and coaching on general platforms — Patreon,
-Discord, Metafy. That model breaks on both sides:
+You watch a guide, you learn the build, you play. And then… your Castle Age is 90 seconds
+late and you have no idea why.
 
-- **For the player** — a PDF and a video do not show execution errors. After a match you
-  still do not know *why* your build order was late, or what to fix in the next game.
-- **For the creator** — subscribers churn once they have downloaded the guides, and live
-  one-on-one sessions are capped by the creator's available hours.
+A PDF and a video can't tell you that. They show the perfect game, not yours.
 
-## What we do
+## What Build Order does
 
-`buildorder.gg` connects strategy guides directly to `.aoe2record` replay files, so a static
-guide becomes something you can actually be measured against.
+You pick **one civilization and one build order**. That's your program.
 
-| Module | What it does | Model |
-|---|---|---|
-| **Practice Engine** | Parses your replays, scores each match, tracks one active program (one civilization + one build order), and returns two lines of feedback. | Free |
-| **Creator Space** | Creator pages, build order extraction from a reference replay, and subscriber-only build orders. | Monthly subscription, platform fee |
-| **Store & Coach Sessions** | Build order packs, annotated replay packs, asynchronous replay reviews, live sessions. | Direct payments |
+Then you just play. After each game, Build Order reads your replay and tells you:
 
-## How the score works
+- **a score out of 100** — how closely you actually followed the build
+- **where it broke** — the first moment your economy drifted off plan
+- **one thing to work on** — a single drill for your next game
 
-Every match gets a **deterministic score from 0 to 100**, computed by the backend from
-measurable checkpoints — never by a language model:
+No theory. No 40-minute video. Two sentences and a number, every game.
 
-- age click times
-- key structure times
-- Town Center idle time
-- villager count at each age click
+## What you see
 
-The profile page charts the last 20 matches of your active program and highlights the error
-you repeat most. After each game you get two sentences: where the build order broke
-(`first_break`), and one drill for the next match (`next_game_drill`).
+Your profile keeps the last 20 games of your program on one chart, and points out the
+mistake you keep repeating. Progress you can actually measure, instead of a vague feeling
+that you're getting better.
+
+## Getting started
+
+1. Create your account at [buildorder.gg](https://buildorder.gg)
+2. Download the small desktop app from the settings page
+3. Play a game — it shows up in the app a few seconds after the match ends
+
+The app runs quietly in the background and only watches your Age of Empires II save folder.
+Nothing to configure, nothing to upload by hand.
+
+## For coaches and creators
+
+Build Order also gives coaches a place to publish build orders and review their students'
+games — with the replay already scored and broken down, so a review takes minutes instead
+of a live call.
+
+Interested? Write to [jchonde@buildorder.gg](mailto:jchonde@buildorder.gg).
 
 ## Repositories
 
 | Repository | What it is |
 |---|---|
-| [**watcher**](https://github.com/buildorder-gg/watcher) | The local client. Watches your AoE2:DE savegame folder and syncs new replays. Rust, ~2 MB, no runtime dependencies. |
-
-## Where we are
-
-- **Phase 1 — Player practice** *(current)*: score engine, active programs, progress chart,
-  two-line feedback. Exit criterion: the tool measurably improves our own match execution
-  before we promote it.
-- **Phase 2 — Content**: 5 to 10 well-known public build orders, with credit and links to
-  their original creators.
-- **Phase 3 — Creators and payments**: visibility controls, replay-to-build-order extraction,
-  Stripe Connect, timeline annotation for coaches.
-
-## Get started
-
-1. Create an account at [buildorder.gg](https://buildorder.gg)
-2. Download the client for your platform from the app's settings
-3. Play — your games appear in the app a few seconds after they end
+| [**watcher**](https://github.com/buildorder-gg/watcher) | The desktop app that syncs your games. Open source. |
 
 ## Links
 
